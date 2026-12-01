@@ -34,7 +34,7 @@ catalogs:
     astro: 7.4.13
     cf: 1.0.0-rc.6
     gen-interface-jp: 0.8.0
-    markuplint: 5.6.1
+    markuplint: 5.7.0
     modern-normalize: 3.0.1
     oxfmt: 0.80.0
     oxlint: 1.95.0
