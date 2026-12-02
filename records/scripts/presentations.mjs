@@ -1,5 +1,5 @@
 export const presentations = [
-  { name: "fec-tokyo-2026", type: "monorepo" },
+  { name: "fec-tokyo-2026", type: "flat" },
   { name: "vuefes-japan-2026", type: "monorepo" },
   { name: "dai-funabashidev-2026", type: "flat" },
   { name: "dai-kichijojipm-2026", type: "monorepo" },

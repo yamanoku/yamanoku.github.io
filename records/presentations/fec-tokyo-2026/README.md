@@ -5,7 +5,3 @@
 ## HTML
 
 https://records.yamanoku.net/fec-tokyo-2026/
-
-## 発表資料
-
-https://records.yamanoku.net/fec-tokyo-2026/slide/
