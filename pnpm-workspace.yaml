@@ -32,7 +32,7 @@ catalogs:
     typescript: 7.0.2
   website:
     astro: 7.4.13
-    cf: 1.0.0-rc.6
+    cf: 1.0.0-rc.7
     gen-interface-jp: 0.8.0
     markuplint: 5.7.0
     modern-normalize: 3.0.1
