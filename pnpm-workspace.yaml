@@ -45,7 +45,7 @@ catalogs:
   presentations:
     "@11ty/eleventy": 3.1.8
     "@iconify-json/twemoji": 1.2.5
-    "@iconify-json/vscode-icons": 1.2.101
+    "@iconify-json/vscode-icons": 1.2.103
     "@slidev/cli": 53.2.1
     "@slidev/client": 53.2.1
     "@slidev/theme-apple-basic": 0.25.1
