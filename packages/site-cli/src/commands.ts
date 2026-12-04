@@ -306,10 +306,13 @@ const resourceArgs = {
   }
 };
 
+const keepEmptyString = (value: string) => value;
+
 const eventUrlArg = {
   eventUrl: {
     type: "string" as const,
-    description: "イベントの公式ページ、または開催ページのURL"
+    parse: keepEmptyString,
+    description: "イベントの公式ページ、または開催ページのURL。空文字で消す"
   }
 };
 
@@ -334,8 +337,16 @@ const stageAddCommand = define({
     },
     ...eventUrlArg,
     ...resourceArgs,
-    description: { type: "string", description: "登壇内容の要約" },
-    note: { type: "string", description: "資料未定などの注記" }
+    description: {
+      type: "string",
+      parse: keepEmptyString,
+      description: "登壇内容の要約"
+    },
+    note: {
+      type: "string",
+      parse: keepEmptyString,
+      description: "資料未定などの注記"
+    }
   },
   run: async (ctx) => {
     const write = consentToWrite(ctx.values);
@@ -408,9 +419,14 @@ const stageUpdateCommand = define({
     ...resourceArgs,
     description: {
       type: "string",
+      parse: keepEmptyString,
       description: "登壇内容の要約。空文字で消す"
     },
-    note: { type: "string", description: "注記。空文字で消す" }
+    note: {
+      type: "string",
+      parse: keepEmptyString,
+      description: "注記。空文字で消す"
+    }
   },
   run: async (ctx) => {
     const write = consentToWrite(ctx.values);
