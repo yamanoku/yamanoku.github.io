@@ -5,6 +5,11 @@ import suffixList from "./public-suffix-rules.json" with { type: "json" };
 const SAFE_DOMAIN =
   /^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+$/;
 
+// Hosts whose icon lives on that origin, not on the registrable domain.
+const FAVICON_ORIGINS: Record<string, string> = {
+  "tokyo.fec.or.jp": "https://tokyo.fec.or.jp/"
+};
+
 // Multi-label, wildcard, and exception rules from the Public Suffix List,
 // including private suffixes. Single-label rules are omitted and use "*".
 // Source: https://publicsuffix.org/list/public_suffix_list.dat (MPL-2.0).
@@ -42,8 +47,18 @@ function hasNonAscii(value: string): boolean {
   return false;
 }
 
+export function faviconName(hostname: string): string | null {
+  const host = hostname.trim().toLowerCase().replace(/\.$/, "");
+  if (Object.hasOwn(FAVICON_ORIGINS, host)) return host;
+  return registrableDomain(hostname);
+}
+
+export function faviconOrigin(name: string): string | null {
+  return FAVICON_ORIGINS[name] ?? null;
+}
+
 export function faviconPublicPath(hostname: string): string | null {
-  const domain = registrableDomain(hostname);
+  const domain = faviconName(hostname);
   if (domain == null) return null;
   return `/favicons/${domain}.png`;
 }
