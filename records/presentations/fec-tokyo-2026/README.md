@@ -5,3 +5,7 @@
 ## HTML
 
 https://records.yamanoku.net/fec-tokyo-2026/
+
+[日本語](https://records.yamanoku.net/fec-tokyo-2026/ja/)
+
+[English](https://records.yamanoku.net/fec-tokyo-2026/en/)
