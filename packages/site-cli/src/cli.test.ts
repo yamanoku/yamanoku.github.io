@@ -267,3 +267,47 @@ it("rejects removing a translation key still used in source files", async () => 
     /使用中の翻訳キーは削除できません: heading.basic/
   );
 });
+
+it("clears a stage note when --note is an empty string", async () => {
+  const recordsPath = resolve(root, "records/src/data/records.json");
+  await mkdir(resolve(root, "records/src/data"), { recursive: true });
+  await writeFile(
+    recordsPath,
+    `${JSON.stringify(
+      [
+        {
+          date: "2026-12-05",
+          event: "Example",
+          resources: [],
+          note: "TBD"
+        }
+      ],
+      null,
+      2
+    )}\n`
+  );
+
+  await runCli([
+    "stages",
+    "update",
+    "2026-12-05",
+    "--event",
+    "Example",
+    "--resource-title",
+    "Talk title",
+    "--resource-url",
+    "https://records.yamanoku.net/example/ja/",
+    "--note",
+    "",
+    "--write"
+  ]);
+
+  const records = JSON.parse(await readFile(recordsPath, "utf8"));
+  assert.equal(records[0].note, undefined);
+  assert.deepEqual(records[0].resources, [
+    {
+      title: "Talk title",
+      url: "https://records.yamanoku.net/example/ja/"
+    }
+  ]);
+});

@@ -2,7 +2,7 @@ import { access, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-import { registrableDomain } from "../src/lib/favicon-domain.ts";
+import { faviconName, faviconOrigin } from "../src/lib/favicon-domain.ts";
 
 const recordsRoot = fileURLToPath(new URL("..", import.meta.url));
 const outDir = path.join(recordsRoot, "public/favicons");
@@ -41,30 +41,57 @@ async function fileExists(file) {
   }
 }
 
+function iconHref(html) {
+  const tags = html.match(/<link\b[^>]*>/gi) ?? [];
+  for (const tag of tags) {
+    if (!/\brel\s*=\s*["'][^"']*\bicon\b/i.test(tag)) continue;
+    const href = tag.match(/\bhref\s*=\s*["']([^"']+)["']/i);
+    if (href) return href[1];
+  }
+  return "/favicon.ico";
+}
+
+async function readImage(url, label) {
+  const response = await fetch(url, {
+    headers: { "user-agent": "records.yamanoku.net favicon fetch" },
+    redirect: "follow",
+    signal: AbortSignal.timeout(15_000)
+  });
+  const bytes = Buffer.from(await response.arrayBuffer());
+  const type = response.headers.get("content-type") ?? "";
+  if (!type.startsWith("image/") || !isImage(bytes)) {
+    throw new Error(
+      `${label} was not an image (${response.status}, ${type || "unknown"})`
+    );
+  }
+  return bytes;
+}
+
+async function iconUrl(domain) {
+  const origin = faviconOrigin(domain);
+  if (!origin) {
+    const endpoint = new URL("https://www.google.com/s2/favicons");
+    endpoint.searchParams.set("domain", domain);
+    endpoint.searchParams.set("sz", "32");
+    return endpoint;
+  }
+
+  const page = await fetch(origin, {
+    headers: { "user-agent": "records.yamanoku.net favicon fetch" },
+    redirect: "follow",
+    signal: AbortSignal.timeout(15_000)
+  });
+  return new URL(iconHref(await page.text()), origin);
+}
+
 async function download(domain) {
   const dest = path.join(outDir, `${domain}.png`);
   if (await fileExists(dest)) return "cached";
 
-  const endpoint = new URL("https://www.google.com/s2/favicons");
-  endpoint.searchParams.set("domain", domain);
-  endpoint.searchParams.set("sz", "32");
-
   let lastError;
   for (let attempt = 0; attempt < 2; attempt += 1) {
     try {
-      const response = await fetch(endpoint, {
-        headers: { "user-agent": "records.yamanoku.net favicon fetch" },
-        redirect: "follow",
-        signal: AbortSignal.timeout(15_000)
-      });
-      const bytes = Buffer.from(await response.arrayBuffer());
-      const type = response.headers.get("content-type") ?? "";
-      // Google replies 404 with a default PNG when it has no icon.
-      if (!type.startsWith("image/") || !isImage(bytes)) {
-        throw new Error(
-          `${domain} was not an image (${response.status}, ${type || "unknown"})`
-        );
-      }
+      const bytes = await readImage(await iconUrl(domain), domain);
       await writeFile(dest, bytes);
       return "fetched";
     } catch (error) {
@@ -94,7 +121,7 @@ export async function fetchFavicons() {
   const domains = new Set();
   for (const url of collectUrls(records)) {
     try {
-      const domain = registrableDomain(new URL(url).hostname);
+      const domain = faviconName(new URL(url).hostname);
       if (domain) domains.add(domain);
     } catch {
       // Skip records whose URL is not absolute.
