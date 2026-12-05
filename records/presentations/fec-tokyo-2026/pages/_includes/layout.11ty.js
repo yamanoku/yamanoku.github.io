@@ -1,5 +1,5 @@
 export function render(data) {
-  const ogpImage = `<meta property="og:image" content="https://records.yamanoku.net/fec-tokyo-2026/images/ogp-image-${data.lang === "ja" ? "ja" : "en"}.png">`;
+  const ogpImage = `<meta property="og:image" content="https://records.yamanoku.net/fec-tokyo-2026/images/og-image-${data.lang === "ja" ? "ja" : "en"}.png">`;
   return `
     <!doctype html>
     <html lang="${data.lang}">
