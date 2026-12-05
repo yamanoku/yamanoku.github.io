@@ -21,6 +21,8 @@ The Web has not only been there. It has evolved along with society. First, what 
 
 GeoCities, and in Japan, Infoseek. The personal web of that time, when anyone could put up a site for free. GeoCities began in 1994 and closed in 2009. There were so many pages there, written in people's own words, made the way they wanted.
 
+Back then, what I enjoyed most was building a "personal website." Looking back now, there was something moving about it: a young person with no real achievements and nothing to present could still build a castle of their own. Even though it wasn't my own domain, just a subdomain from a rental hosting service, I was thrilled to be able to leave a trace of myself there.
+
 What grew out of the era called Web 1.0 was Web 2.0. Web content could now change dynamically. Platforms run by companies became the center, and people shared content with each other there.
 
 Compared with the days of 1.0, the Web slowly took on a commercial character, moving away from a gathering of individuals. Advertising, growth, engagement. Being seen, keeping going, and spreading became the value of a page.
