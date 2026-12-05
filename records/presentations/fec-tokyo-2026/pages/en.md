@@ -15,7 +15,7 @@ The talk itself starts here, at the opening `<body>` tag.
 
 2026 is almost over. How has the year been for you? The wave of generative AI still has not settled. Vulnerabilities that even the Prime Minister has warned about, and leaks of personal information and company data, have kept coming. For developers, it has felt like a year that never quite calmed down.
 
-At the same time, this year is a milestone for the Web. It has been 35 years since the Web was opened to the public. On August 6, 1991, Tim Berners-Lee published the first website. What started as a system for reading documents is now something we cannot do without.
+At the same time, this year is a milestone for the Web. It has been 35 years since the Web was opened to the public. What started as a system for reading documents is now something we cannot do without.
 
 The Web has not only been there. It has evolved along with society. First, what people call Web 1.0. That was an era when the point was to look at static HTML pages sent back from a server.
 

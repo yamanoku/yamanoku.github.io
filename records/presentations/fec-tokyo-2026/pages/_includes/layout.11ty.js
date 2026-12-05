@@ -1,4 +1,5 @@
 export function render(data) {
+  const ogpImage = `<meta property="og:image" content="https://records.yamanoku.net/fec-tokyo-2026/images/ogp-image-${data.lang === "ja" ? "ja" : "en"}.png">`;
   return `
     <!doctype html>
     <html lang="${data.lang}">
@@ -8,7 +9,7 @@ export function render(data) {
         <title>${data.title}</title>
         <meta property="og:title" content="${data.title}">
         <meta property="og:description" content="${data.description}">
-        <meta property="og:image" content="https://records.yamanoku.net/fec-tokyo-2026/images/og-image.png">
+        ${ogpImage}
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:site" content="@yamanoku">
         <meta name="twitter:image:alt" content="${data.title}">
