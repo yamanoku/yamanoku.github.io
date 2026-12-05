@@ -33,9 +33,11 @@ I open the Web every day, and yet it has started to feel close and far away at t
 
 What do I want to make? What am I looking for? What am I aiming at? I had lost track of what was what.
 
-I want to look again at the personal sites from the time when I was enjoying myself.
+When I looked back and asked what it was that I had enjoyed, I remembered the time when I was making personal sites and putting them out. To recall that experience once more, I looked again at personal sites as they are now.
 
-Let me define what I mean by a personal site in this talk.
+In this talk, I will look back at movements around personal sites in places around the world, and I will introduce the power of HTML that I came to notice there.
+
+First, let me define what I mean by a personal site in this talk.
 
 You can see a person's own activity there. It is a place for self-expression, with a strong sense of originality. It does not have to be useful to anyone in particular. It is simply there. It sometimes contains a portfolio. That is a value apart from convenience and efficiency. It does not have to be a page that exists only to solve someone else's problem.
 
@@ -43,35 +45,19 @@ From here, I will look at practices that have given that value a name. I think o
 
 The first one is Brutalist Web Design. It comes from brutalism in architecture. You do not hide the material. You show the concrete as it is. On the Web, too, you use the default elements and avoid excess decoration. The structure of the HTML itself comes to the front.
 
-The next screen is Handmade Web and Poetic Web.
+My own personal site also takes a form that lays the HTML bare. I did not intend that, but I find myself feeling the spirit of Brutal Web in it.
 
-In "[A Handmade Web](https://luckysoap.com/handmadeweb/)," J.R. Carpenter defines the handmade web like this.
+In the context of making things by hand, there is also a practice called A Handmade Web. It is the work of rewriting, with your own hands, things that had been made in a fixed form by a CMS or a no-code tool. It is a way of thinking that brings something like DIY, or like making a zine, into the making of a website.
 
-> I evoke the term “handmade web” to refer to web pages coded by hand rather than by software; web pages made and maintained by individuals rather than by businesses or corporations; web pages which are provisional, temporary, or one-of-a-kind; web pages which challenge conventions of reading, writing, design, ownership, privacy, security, or identity.
+Poetic Web refers to a practice that is more about sensation, and about looking for the meaning ourselves, than about something that already has a purpose or a meaning. The sites look a little different. A bit more idiosyncratic, or simply very silly, or outside the mainstream. They do not follow the conventional wisdom of web design. It is a way of thinking that accepts even that.
 
-Pages written by hand, not by software. Pages made and kept by individuals, not by companies. Pages that are provisional, temporary, and unlike any other. Pages that challenge the conventions of reading, writing, design, ownership, privacy, security, and identity. The Web as personal handwork, like a zine.
-
-On the other side is Poetic Web. Kristoffer Tjalve talks about it this way. He says he identifies with the metaphor of poetry, and with suggestion.
-
-> Their sites look a bit different. Maybe they're a bit more idiosyncratic, maybe they're just very silly or there's something that makes them not very mainstream, they don’t follow the conventional wisdom of web design.
-
-The sites look a little different. A bit more idiosyncratic, or simply very silly, or outside the mainstream. They do not follow the conventional wisdom of web design.
-
-Chia Amisola talks about making a site as an act of caring for yourself. She also writes that making things by hand is the most direct way to keep the Web human. I take it as an act that is more handmade, more intimate, political, personal, and poetic.
-
-In 2013, Kyle Drake launched [Neocities](https://neocities.org/). A place for individuals after GeoCities closed. These are the words from when it opened.
-
-> The purpose of this project is not to inspire nostalgia. It's to rebuild the platform for us to be able to be creative again.
-
-The purpose of this project is not to stir up nostalgia. It is to rebuild a platform where we can be creative again.
-
-On Neocities, you can make your own site for free, with no ads. There is also an HTML editor in the browser.
+In 2013, [Neocities](https://neocities.org/) was launched, a spiritual successor to GeoCities. They say the purpose of the project is not to sink into nostalgia, but to rebuild a platform where we can be creative again. On Neocities, you can make your own site for free, with no ads. There is also an HTML editor in the browser.
 
 Next is [naru.pub](https://naru.pub/). It is a platform for personal websites in Korea. Hand-written sites are lined up there, and on the same screen there is also a way to make one by asking an AI app. Writing by hand and asking AI sit next to each other.
 
-There is also a service called [Adring](https://adring.net/), where personal websites exchange advertising space with each other. When you place an ad, you earn credits, and with those credits you can show your own site on other participating sites. It recreates the old mutual-link arrangement, in the form of advertising.
+This takes a different form from a personal site, but let me also introduce the service [Adring](https://adring.net/). It recreates the old practice of mutual links, in the form of advertising. When you place an ad, you earn credits, and with those credits, it seems you can show your own site on other participating sites.
 
-The last one I will introduce is [diagram.website](https://diagram.website/). It is a map of small, personal Web practices. HTML Energy, Handmade Web, Brutalist Websites, Poetic Web, Digital Gardens, Neocities, GeoCities. The words that have come up today are all on this one page.
+Last, I will also introduce [diagram.website](https://diagram.website/), a map that gathers the lineage of the small, handmade Web I have introduced so far. The words that have come up today are included in this one map.
 
 Of these practices, the one I became most interested in is HTML Energy.
 
@@ -79,23 +65,21 @@ HTML Energy is a movement started by Elliott Cost and Laurel Schwulst. It is a m
 
 Photographs remain of those gatherings. Someone writing tags on the grass. People sitting in a circle. Someone holding the yellow [Internet Phone Book](https://internetphonebook.net/). The green circle is the mark of HTML Energy. As a gathering of people, it shows that the Web is still alive.
 
-HTML Day has been held in Japan as well. The organizer is Kitasenju Design.
+In fact, HTML Day was held in Japan as well. It was held in Tokyo, and the organizer is a person called Kitasenju Design.
 
-This is HTML Night in Tokyo. As a pre-event for this year's HTML Day, it was held in Tokyo on August 7. It was less a meeting for checking the correct way to write, and more a place where people who want to talk about what they like about HTML can get together.
+I became more interested in this practice of people gathering to write HTML, and I wanted to make a gathering in a similar form myself, so I started an event called HTML Night in Tokyo.
 
-And this is this year's [HTML Day 2026](https://2026.html.energy/). August 8, a day for writing HTML and celebrating it around the world. It has continued for four years. Fukuoka, Ottawa, Brussels, Strasbourg. The list of cities is the page itself.
+As a pre-event for this year's HTML Day, I held it in Tokyo on August 7. It was less a meeting for checking the correct way to write HTML, and more a place where people who want to talk about what they like about HTML can get together.
 
-One of those gatherings is HTML Day 2026 in Tokatsu, which I organized.
+And this is this year's [HTML Day 2026](https://2026.html.energy/). HTML Day was held again this year in many places around the world, and the list of those cities is the page itself.
+
+One of them is [HTML Day 2026 in Tokatsu](https://htmlday2026.toukatsu.dev/), which I organized.
 
 A personal site about pancakes. A Ferris wheel moved by animation. A game where you sink a submarine. Flick input. A page where you race to see how fast you can open a dialog. An introduction to a dog that you read by scrolling sideways. One participant wrote about their memories of HTML, and the name Infoseek comes up. The words from the first half of this talk come back as someone's personal history.
 
 The power of HTML is how forgiving it is, that you can read it, and the freedom of expression. Even if a tag is missing, the browser tries to display the page. Open the source, and you can see the structure. You can step away from the mold of a framework and assemble the structure you like. Incompleteness, and the traces of having thought something through, stay on the page.
 
-Now that generative AI can easily produce pages that are average and optimized, I think there is a reason to write HTML with your own hands.
-
-Leaving a trace of yourself. Leaving incompleteness as it is. Bringing the freedom of expression back into your own hands. It is the act of making a personal place, apart from efficiency and scale.
-
-When you get home today, try writing HTML that belongs only to you.
+Now that generative AI can easily produce pages that are average and optimized, I think there is a reason to write HTML with your own hands. When you get home today, try writing HTML that belongs only to you.
 
 Last, a short introduction. I am yamanoku. I would be glad if, after this, we can keep talking about questions, impressions, and the feelings you have about personal sites.
 
