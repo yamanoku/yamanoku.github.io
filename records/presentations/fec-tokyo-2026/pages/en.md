@@ -7,6 +7,10 @@ lang: en
 
 [日本語](../ja/) / [English](../en/)
 
+## Slides
+
+[Speaker Deck](https://speakerdeck.com/yamanoku/believe-html-energy)
+
 ## Speaker Notes
 
 Today's slides are made as a single HTML document. Once again, the title of this talk is "HTML Energy: Revisiting the Power of HTML in the Generative AI Era."

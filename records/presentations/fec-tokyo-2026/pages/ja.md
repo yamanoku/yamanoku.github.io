@@ -7,6 +7,10 @@ lang: ja
 
 [日本語](../ja/) / [English](../en/)
 
+## スライド
+
+[Speaker Deck](https://speakerdeck.com/yamanoku/believe-html-energy)
+
 ## スピーカーノート
 
 今日のスライドは、ひとつのHTML文書として作ってあります。改めて、発表タイトルは「HTML Energy～生成AI時代にHTMLのパワーを見直してみる」です。
