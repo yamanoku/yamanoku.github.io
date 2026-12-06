@@ -96,18 +96,14 @@ HTMLのパワーは、寛容さ、読めること、表現の自由度です。�
 ### HTML Energy
 
 - [HTML Energy](https://html.energy/)
-- [HTML Energy Events](https://html.energy/events.html)
-- [HTML is writing, and a guide to running your own freewrite](https://html.energy/pages/html-is-writing-and-a-guide-to-running-your-own-freewrite/)
-- [Imagine](https://html.energy/pages/imagine/)
-- [write.html.energy](https://write.html.energy/)
-- [HTML Day 2026](https://2026.html.energy/)
-- [HTML Energy（Podcast）](https://podcasts.apple.com/us/podcast/html-energy/id1500840011)
-- [HTML Energy — Library Stack](https://www.librarystack.org/html-energy/)
+  - [HTML Energy Events](https://html.energy/events.html)
+  - [HTML is writing, and a guide to running your own freewrite](https://html.energy/pages/html-is-writing-and-a-guide-to-running-your-own-freewrite/)
+  - [Imagine](https://html.energy/pages/imagine/)
+  - [write.html.energy](https://write.html.energy/)
+  - [HTML Day 2026](https://2026.html.energy/)
+  - [HTML Energy（Podcast）](https://podcasts.apple.com/us/podcast/html-energy/id1500840011)
+  - [HTML Energy — Library Stack](https://www.librarystack.org/html-energy/)
 - [MIT Technology Review（2023-12-21）](https://www.technologyreview.com/2023/12/21/1084525/internet-whimsy-html-energy/)
-- [Laurel Schwulst “My website is a shifting house next to a river of knowledge. What could yours be?”](https://thecreativeindependent.com/essays/laurel-schwulst-my-website-is-a-shifting-house-next-to-a-river-of-knowledge-what-could-yours-be/)
-- [My website is a shifting house](https://laurelschwulst.com/e/my-website-is-a-shifting-house/)
-- [Hosting Worlds: A Conversation with Laurel Schwulst](https://lullabymachine.com/essays/hosting-worlds)
-- [Laurel Schwulst](https://laurelschwulst.com/)
 - [HTML Day 2026 in 東葛](https://htmlday2026.toukatsu.dev/)
 - [HTML Day Tokyo](https://htmldaytokyo.neocities.org/)
 
@@ -125,8 +121,6 @@ HTMLのパワーは、寛容さ、読めること、表現の自由度です。�
 - [The hottest trend in web design is intentionally ugly, unusable sites（The Washington Post）](https://www.washingtonpost.com/news/the-intersect/wp/2016/05/09/the-hottest-trend-in-web-design-is-intentionally-ugly-unusable-sites/)
 - [The Split Personality Of Brutalist Web Development（Smashing Magazine）](https://www.smashingmagazine.com/2020/01/split-personality-brutalist-web-development/)
 - [Brutal Web](https://www.brutalweb.com/)
-- [Brutal Web への投稿](https://www.brutalweb.com/submit/)
-- [Hacker News](https://news.ycombinator.com/)
 - [Brutal Web — \[Neo\]-Brutalist Websites Gallery（Fountn）](https://fountn.design/resource/brutal-web-neo-brutalist-websites-gallery/)
 
 ### A Handmade Web
@@ -153,12 +147,10 @@ HTMLのパワーは、寛容さ、読めること、表現の自由度です。�
 - [Paging the Poetic Web（Are.na Editorial）](https://www.are.na/editorial/paging-the-poetic-web)
 - [Internet Phone Book on Are.na](https://sandbox.elliott.computer/ipb/)
 
-### 最初のウェブ、個人サイト
+### 個人サイト
 
-- [World Wide Web](https://info.cern.ch/hypertext/WWW/TheProject.html)
 - [Neocities](https://neocities.org/)
 - [Making the Web Fun Again（Kyle Drake, 2013）](https://web.archive.org/web/20150607191157/https://neocities.org/blog/making-the-web-fun-again)
-- [XXIIVV](https://wiki.xxiivv.com/)
 - [naru.pub](https://naru.pub/)
 - [Adring](https://adring.net/)
 - [diagram.website](https://diagram.website/)
