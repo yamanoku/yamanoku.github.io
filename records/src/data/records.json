@@ -5,8 +5,12 @@
     "eventUrl": "https://tokyo.fec.or.jp/2026/",
     "resources": [
       {
-        "title": "HTML Energy～生成AI時代にHTMLのパワーを見直してみる",
+        "title": "HTML Energy～生成AI時代にHTMLのパワーを見直してみる（スピーカーノート）",
         "url": "https://records.yamanoku.net/fec-tokyo-2026/ja/"
+      },
+      {
+        "title": "HTML Energy～生成AI時代にHTMLのパワーを見直してみる（発表スライド）",
+        "url": "https://speakerdeck.com/yamanoku/believe-html-energy"
       }
     ],
     "description": "Web公開35年の2026年を起点に、個人サイトからプラットフォーム、生成AIによる量産までをたどり、効率とは別にある個人サイトの価値を見直した。Brutalist WebやHandmade Web、Poetic Web、NeocitiesからHTML EnergyとHTML Day、自ら主催したHTML Day 2026 in 東葛までを接続し、寛容さ・可読性・表現の自由を、手でHTMLを書く意味として位置づけた。"
