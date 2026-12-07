@@ -1,5 +1,15 @@
 [
   {
+    "title": "FEC Tokyo 2026に登壇しました",
+    "url": "https://weblog.yamanoku.net/%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%E6%9D%B1%E4%BA%AC2026%E3%81%AB%E7%99%BB%E5%A3%87%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+    "datetime": "2026-12-07T17:00:00+09:00"
+  },
+  {
+    "title": "YAPC::Tokyo 2026に参加しました",
+    "url": "https://weblog.yamanoku.net/YAPC%3A%3ATokyo_2026%E3%81%AB%E5%8F%82%E5%8A%A0%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F",
+    "datetime": "2026-11-30T19:30:00+09:00"
+  },
+  {
     "title": "Vue Fes Japan 2026で登壇＆コアスタッフとして参加しました",
     "url": "https://note.com/yamanoku/n/nb84de7d78dc1",
     "datetime": "2026-10-28T17:26:00+09:00"
@@ -13,15 +23,5 @@
     "title": "TSKaigi 2026に参加＆登壇してきました！",
     "url": "https://qiita.com/okuto_oyama/items/6b93d82a7da79f7e3d15",
     "datetime": "2026-06-12T12:00:00+09:00"
-  },
-  {
-    "title": "動的な変更をスクリーンリーダーに伝えるNuxtAnnouncerの紹介",
-    "url": "https://zenn.dev/comm_vue_nuxt/articles/feat-nuxt-announcer",
-    "datetime": "2026-03-13T12:00:00.00+09:00"
-  },
-  {
-    "title": "選んだ技術を、自分たちで正解にする。SchooがVueエコシステムと共に歩む理由",
-    "url": "https://qiita.com/okuto_oyama/items/a981c84dbcf90edd9b62",
-    "datetime": "2026-02-24T08:20:00.00+09:00"
   }
 ]
