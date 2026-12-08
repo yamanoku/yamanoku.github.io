@@ -188,8 +188,9 @@ it("prints only the version for --version --json", async () => {
 
 it("shows group help without reading the data files", async () => {
   const { stdout } = await capture(() => runCli(["stages"]));
-  assert.match(stdout, /stages add/);
-  assert.match(stdout, /site stages add/);
+  assert.match(stdout, /site stages \[COMMANDS\]/);
+  assert.match(stdout, /^ {2}add /m);
+  assert.match(stdout, /site stages <COMMAND> --help/);
 });
 
 it("searches commands offline", async () => {

@@ -104,11 +104,6 @@ const asAlias = <T extends object>(command: T): T & { internal: true } => ({
   internal: true as const
 });
 
-const groupHelp = async (ctx: { commandPath: string[] }): Promise<void> => {
-  const { showHelp } = await import("./cli.js");
-  await showHelp(ctx.commandPath);
-};
-
 const consentToWrite = (values: object): boolean => {
   const write = flagValue(values, "write") === true;
   const dryRun = flagValue(values, "dry-run") === true;
@@ -272,7 +267,6 @@ const writingRemoveCommand = define({
 const writingCommand = define({
   name: "writings",
   description: "表示する執筆5件を更新する",
-  run: groupHelp,
   subCommands: {
     add: writingAddCommand,
     remove: writingRemoveCommand,
@@ -541,7 +535,6 @@ const stageRemoveCommand = define({
 const stageCommand = define({
   name: "stages",
   description: "登壇記録を更新する",
-  run: groupHelp,
   subCommands: {
     add: stageAddCommand,
     update: stageUpdateCommand,
@@ -620,7 +613,6 @@ const profileSetCommand = define({
 const profileCommand = define({
   name: "profile",
   description: "基本プロフィールを更新する",
-  run: groupHelp,
   subCommands: {
     set: profileSetCommand,
     inspect: profileInspectCommand,
@@ -860,7 +852,6 @@ const linkRemoveCommand = define({
 const linkCommand = define({
   name: "links",
   description: "SNS、rel=me、OSS、支援リンクを更新する",
-  run: groupHelp,
   subCommands: {
     add: linkAddCommand,
     update: linkUpdateCommand,
@@ -1178,7 +1169,6 @@ const workRemoveCommand = define({
 const portfolioCommand = define({
   name: "portfolio",
   description: "ポートフォリオを更新する",
-  run: groupHelp,
   subCommands: {
     add: workAddCommand,
     update: workUpdateCommand,
@@ -1234,7 +1224,6 @@ const journalYearsRemoveCommand = define({
 const journalYearsCommand = define({
   name: "years",
   description: "日報の年を更新する",
-  run: groupHelp,
   subCommands: {
     add: journalYearsAddCommand,
     remove: journalYearsRemoveCommand,
@@ -1261,7 +1250,6 @@ const journalRemoveYearCommand = define({
 const journalCommand = define({
   name: "journal",
   description: "日報リンクの年を更新する",
-  run: groupHelp,
   subCommands: {
     years: journalYearsCommand,
     "add-year": journalAddYearCommand,
@@ -1358,7 +1346,6 @@ const i18nRemoveCommand = define({
 const i18nCommand = define({
   name: "i18n",
   description: "日英の翻訳を更新する",
-  run: groupHelp,
   subCommands: {
     set: i18nSetCommand,
     remove: i18nRemoveCommand,
@@ -1426,7 +1413,6 @@ const sectionDisableCommand = createSectionCommand(false);
 const sectionCommand = define({
   name: "sections",
   description: "トップページのセクション表示を更新する",
-  run: groupHelp,
   subCommands: {
     enable: sectionEnableCommand,
     disable: sectionDisableCommand,
@@ -1471,7 +1457,6 @@ const podcastSyncCommand = define({
 const podcastCommand = define({
   name: "podcast",
   description: "お元気ですか.fmを更新する",
-  run: groupHelp,
   subCommands: { sync: podcastSyncCommand }
 });
 
@@ -1602,7 +1587,6 @@ const helpSearchCommand = define({
 const helpCommand = define({
   name: "help",
   description: "コマンドを探す",
-  run: groupHelp,
   subCommands: {
     search: helpSearchCommand
   }
@@ -1617,7 +1601,6 @@ export const rootCommand = define({
 
 コマンドを探す
   site help search 登壇`,
-  run: groupHelp,
   subCommands: {
     writings: writingCommand,
     writing: asAlias(writingCommand),
