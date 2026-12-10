@@ -205,6 +205,17 @@ describe("site content mutations", () => {
     const oldest = current[0];
     const next = updateWork(current, oldest.id, { createdAt: "2099-01-01" });
     assert.equal(next.at(-1)?.id, oldest.id);
+    const withThumbnail = updateWork(current, oldest.id, {
+      thumbnail: {
+        url: "/thumbnails/example.png",
+        width: 2400,
+        height: 1260
+      }
+    });
+    assert.equal(
+      withThumbnail.find((work) => work.id === oldest.id)?.thumbnail?.url,
+      "/thumbnails/example.png"
+    );
     assert.equal(next.at(-1)?.thumbnail?.url, oldest.thumbnail?.url);
     assert.equal(next.at(-1)?.thumbnail?.width, oldest.thumbnail?.width);
     assert.equal(next.at(-1)?.thumbnail?.height, oldest.thumbnail?.height);

@@ -487,6 +487,11 @@
     ],
     "articles": [],
     "github": "https://github.com/yamanoku/weblog",
-    "site": "https://weblog.yamanoku.net/"
+    "site": "https://weblog.yamanoku.net/",
+    "thumbnail": {
+      "url": "/thumbnails/weblog.png",
+      "width": 2400,
+      "height": 1260
+    }
   }
 ]
