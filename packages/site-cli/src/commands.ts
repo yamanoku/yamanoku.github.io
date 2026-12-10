@@ -14,6 +14,7 @@ import {
   isWorkCategory,
   normalizeWorkCategories,
   type WorkCategory,
+  type WorkThumbnail,
   validateRecords,
   validateSiteContent,
   validatePortfolio,
@@ -896,6 +897,46 @@ const workDetailArgs = {
   }
 };
 
+const thumbnailArgs = {
+  thumbnailUrl: {
+    type: "string" as const,
+    description:
+      "サムネイルのURL。/thumbnails/ 以下か HTTP(S)。幅と高さと同時に指定する"
+  },
+  thumbnailWidth: {
+    type: "number" as const,
+    description: "サムネイルの幅。正の整数"
+  },
+  thumbnailHeight: {
+    type: "number" as const,
+    description: "サムネイルの高さ。正の整数"
+  }
+};
+
+const parseWorkThumbnail = (
+  url: string | undefined,
+  width: number | undefined,
+  height: number | undefined
+): WorkThumbnail | undefined => {
+  if (url === undefined && width === undefined && height === undefined) {
+    return undefined;
+  }
+  if (url === undefined || width === undefined || height === undefined) {
+    throw usage(
+      "--thumbnail-url、--thumbnail-width、--thumbnail-height は同時に指定してください。"
+    );
+  }
+  if (
+    !Number.isInteger(width) ||
+    width <= 0 ||
+    !Number.isInteger(height) ||
+    height <= 0
+  ) {
+    throw usage("サムネイルの幅と高さは正の整数にしてください。");
+  }
+  return { url, width, height };
+};
+
 const appendWorkDetails = (
   args: string[],
   categories: string[] | undefined,
@@ -1041,6 +1082,7 @@ const workUpdateCommand = define({
     descriptionEn: { type: "string", description: "新しい英語の概要" },
     created: { type: "string", description: "新しい作成日。YYYY-MM-DD" },
     ...workDetailArgs,
+    ...thumbnailArgs,
     clearArticles: {
       type: "boolean",
       description: "関連記事を空にする"
@@ -1064,6 +1106,11 @@ const workUpdateCommand = define({
         "--clear-articles と --article-title、--article-url は同時に使えません。"
       );
     }
+    const thumbnail = parseWorkThumbnail(
+      ctx.values.thumbnailUrl,
+      ctx.values.thumbnailWidth,
+      ctx.values.thumbnailHeight
+    );
     const write = consentToWrite(ctx.values);
     const { paths, portfolio } = await readPortfolio();
     const next = updateWork(portfolio, ctx.values.id, {
@@ -1098,7 +1145,8 @@ const workUpdateCommand = define({
                 ctx.values.articleUrl ?? []
               )
             }
-          : {})
+          : {}),
+      ...(thumbnail === undefined ? {} : { thumbnail })
     });
     const result = await writeJson(paths.portfolio, next, { write });
     const nextArgs = ["portfolio", "update", ctx.values.id];
@@ -1120,6 +1168,16 @@ const workUpdateCommand = define({
     }
     if (ctx.values.created !== undefined) {
       nextArgs.push("--created", ctx.values.created);
+    }
+    if (thumbnail !== undefined) {
+      nextArgs.push(
+        "--thumbnail-url",
+        thumbnail.url,
+        "--thumbnail-width",
+        String(thumbnail.width),
+        "--thumbnail-height",
+        String(thumbnail.height)
+      );
     }
     appendWorkDetails(nextArgs, ctx.values.category, undefined, undefined);
     if (ctx.values.clearArticles === true) {
