@@ -472,5 +472,21 @@
     ],
     "github": "https://github.com/yamanoku/htmlday2026",
     "site": "https://htmlday2026.toukatsu.dev/"
+  },
+  {
+    "id": "weblog",
+    "name": "weblog.yamanoku.net",
+    "description": {
+      "ja": "yamanoku 一人が公開するハイパーテキストです。記事、日記、ミニブログ、ブックマークと、Cosense から取り込んだページを一つのホストに置きます。本文の正本はプレーンテキストで、表示する HTML はそこから作ります。タイトルは双方向に辿れ、人間向けのフィードも出せます。リモートのインスタンスは ActivityPub の acct:yamanoku@weblog.yamanoku.net をフォローできます。書く人は所有者だけで、ブラウザと CLI から同じ経路で作成、更新、公開、削除をします。実行は Cloudflare の無料枠を前提にし、仕様を先に書いてから実装しています。",
+      "en": "A public hypertext written by yamanoku alone. Articles, diaries, short posts, bookmarks, and pages imported from Cosense live on one host. The canonical body is plain text, and the HTML readers see is produced from it. Titles can be followed in both directions, and the host publishes human-readable feeds. A remote instance can follow the ActivityPub actor acct:yamanoku@weblog.yamanoku.net. Only the owner writes, creating, updating, publishing, and deleting entries from the browser and the CLI through the same path. The app runs on Cloudflare’s free tier, with the specifications written before the implementation."
+    },
+    "createdAt": "2026-11-02",
+    "categories": [
+      "website",
+      "source-code"
+    ],
+    "articles": [],
+    "github": "https://github.com/yamanoku/weblog",
+    "site": "https://weblog.yamanoku.net/"
   }
 ]
