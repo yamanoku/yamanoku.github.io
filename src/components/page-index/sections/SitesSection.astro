@@ -1,0 +1,50 @@
+---
+import { getLanguageFromURL, useTranslations } from "../../../i18n/util";
+
+const lang = getLanguageFromURL(Astro.url.pathname) === "en" ? "en" : "ja";
+const t = useTranslations(Astro);
+
+const sites = [
+  {
+    id: "portfolio",
+    href:
+      lang === "en"
+        ? "https://portfolio.yamanoku.net/en/"
+        : "https://portfolio.yamanoku.net/",
+    label: "portfolio.yamanoku.net",
+    description: t("sites.portfolio")
+  },
+  {
+    id: "daily-journal",
+    href: "https://weblog.yamanoku.net/",
+    label: "weblog.yamanoku.net",
+    description: t("sites.weblog")
+  },
+  {
+    id: "presentations",
+    href: "https://records.yamanoku.net/",
+    label: "records.yamanoku.net",
+    description: t("sites.records")
+  },
+  {
+    id: "archives",
+    href: "https://archives.yamanoku.net/",
+    label: "archives.yamanoku.net",
+    description: t("sites.archives")
+  }
+];
+---
+
+<section id="sites" aria-labelledby="sites-heading">
+  <h2 id="sites-heading">{t("heading.sites")}</h2>
+  {
+    sites.map((site) => (
+      <section id={site.id} aria-labelledby={`${site.id}-heading`}>
+        <h3 id={`${site.id}-heading`}>
+          <a href={site.href}>{site.label}</a>
+        </h3>
+        <p>{site.description}</p>
+      </section>
+    ))
+  }
+</section>
