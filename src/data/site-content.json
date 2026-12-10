@@ -95,10 +95,10 @@
       "contact.email-error": "エラー: メールアドレスは you@example.com の形式で入力してください。",
       "contact.message-error": "エラー: 用件を入力してください。",
       "contact.subject": "件名（任意）",
-      "sites.weblog": "日記や記事、ブックマーク、つぶやきなどを集約させたウェブログサイトです。",
-      "sites.records": "これまでの登壇と発表資料をまとめたサイトです。",
-      "sites.archives": "これまで書いてきた記事やログをまとめたサイトです。",
-      "sites.portfolio": "やまのく（yamanoku）の個人制作物・プロジェクトに関するサイトです。"
+      "sites.weblog": "日記や記事、ブックマーク、つぶやきなどを集約させたウェブログです。近況や、そのとき気になったものを見てみたい人向けのサイトです。",
+      "sites.records": "これまでの登壇と発表資料をまとめたサイトです。どのような登壇をしてきたかを知りたい人、登壇依頼前にこれまでの登壇内容を確認したい人向けのサイトです。",
+      "sites.archives": "これまで書いてきた記事やログをまとめたサイトです。過去の記事を探している・読みたい人向けのサイトです。",
+      "sites.portfolio": "個人制作物・プロジェクトをまとめたサイトです。どのような制作物があるかを知りたい人、お仕事の依頼前にこれまでの実績を確認したい人向けのサイトです。"
     },
     "en": {
       "meta.description": "Okuto Oyama Portfolio Site",
@@ -154,10 +154,10 @@
       "contact.email-error": "Error: Enter an email address in the format you@example.com.",
       "contact.message-error": "Error: Enter a message.",
       "contact.subject": "Subject (optional)",
-      "sites.weblog": "A weblog site gathering diaries, articles, bookmarks, short posts, and more.",
-      "sites.records": "Talks and presentation materials to date.",
-      "sites.archives": "Articles and logs written to date.",
-      "sites.portfolio": "yamanoku's personal works and projects."
+      "sites.weblog": "A weblog gathering diaries, articles, bookmarks, short posts, and more. For people who want to see recent updates and things that caught his attention at the time.",
+      "sites.records": "A site gathering talks and presentation materials to date. For people who want to know what talks he has given, and for people who want to check past talks before requesting one.",
+      "sites.archives": "A site gathering articles and logs written to date. For people who are looking for past articles, or who want to read them.",
+      "sites.portfolio": "A site gathering personal works and projects. For people who want to know what works there are, and for people who want to check the track record before requesting work."
     }
   },
   "journal": {
