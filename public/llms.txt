@@ -1,11 +1,6 @@
 # yamanoku.net
 
-> yamanoku.net is Okuto Oyama's portal site.
-
-## Languages
-
-- [日本語](https://yamanoku.net)
-- [English](https://yamanoku.net/en/)
+> yamanoku.net is Okuto Oyama's portal site. It links to his portfolio, weblog, talk records, and article archive.
 
 ## Basic Info
 
@@ -16,59 +11,49 @@
 - Birthplace: Noshiro, Akita
 - Location: Nagareyama, Chiba
 - Family: Wife, daughter, 2 cats and a large dog
-- Organization: Schoo Inc.
 
-## Open Source Activity
+## Sites List
 
-> In addition to working for a company, I have been contributing to open source since 2020 in my spare time. I translate documents, propose accessibility improvements, respond to fixes, and make other minor corrections.
+### portfolio.yamanoku.net
 
-- [Open Source Activity All Logs](https://yamanoku.notion.site/170f2fefa69c80959582f75f6e5b4b3f)
-- [Open Source Activity Log 2025](https://yamanoku.notion.site/2025-6415641600a749d58ae57cb39f1bdbbb)
-- [Open Source Activity Log 2024](https://yamanoku.notion.site/2024-170f2fefa69c80c1a13dfe86d477010e)
-- [Open Source Activity Log 2023](https://yamanoku.notion.site/2023-9c066732fb5f40aa92dc19602047b445)
-- [Open Source Activity Log 2022](https://yamanoku.notion.site/2022-0c6dae397ac8424ebd626d06afd822b8)
-- [Open Source Activity Log 2021](https://yamanoku.notion.site/2021-2c4fa51b832645f494698ebd11e069f9)
+> A site gathering personal works and projects. For people who want to know what works there are, and for people who want to check the track record before requesting work.
 
-### Donate & Sponsor
+- [日本語](https://portfolio.yamanoku.net/)
+- [English](https://portfolio.yamanoku.net/en/)
 
-> If you are interested in my work, presentations and activities, you can donate me by.
+### weblog.yamanoku.net
 
-- [GitHub Sponsors](https://github.com/sponsors/yamanoku)
-- [Stripe Payment Links](https://buy.stripe.com/00gaEY1Eh5bE7VC8ww)
-- [Buy me a coffee](https://buymeacoffee.com/yamanoku)
+> A weblog gathering diaries, articles, bookmarks, short posts, and more. For people who want to see recent updates and things that caught his attention at the time.
 
-## Daily journal
+- [weblog.yamanoku.net](https://weblog.yamanoku.net/)
 
-> I utilize Helpfeel Cosense to compile daily events and interesting news in the form of a journal. Rather than updating daily, I post whenever inspiration strikes.
+### records.yamanoku.net
 
-- [nippo-2025](https://scrapbox.io/yamanoku/nippo-2025)
-- [nippo-2024](https://scrapbox.io/yamanoku/nippo-2024)
-- [nippo-2023](https://scrapbox.io/yamanoku/nippo-2023)
-- [nippo-2022](https://scrapbox.io/yamanoku/nippo-2022)
-- [nippo-2021](https://scrapbox.io/yamanoku/nippo-2021)
+> A site gathering talks and presentation materials to date. For people who want to know what talks he has given, and for people who want to check past talks before requesting one.
 
-## Presentations - Stage
+- [records.yamanoku.net](https://records.yamanoku.net/)
 
-> yamanoku / Oyama Okuto's past presentations
+### archives.yamanoku.net
 
-- [yamanoku/Records](https://github.com/yamanoku/records)
+> A site gathering articles and logs written to date. For people who are looking for past articles, or who want to read them.
 
-## Works
+- [archives.yamanoku.net](https://archives.yamanoku.net/)
 
-> Open source projects published by yamanoku
+## Ogenki-desuka.fm
 
-- [works.yamanoku.net](https://works.yamanoku.net/)
+> A podcast where I casually chat with takanorip about recent happenings, UI and product design, careers, life hacks, and more. Showing the latest episodes.
 
-## Presentations - Writing
-
-> yamanoku / Oyama Okuto's past writing contents
-
-- [アーカイブ | yamanoku.net](https://archives.yamanoku.net/)
+Past episodes: [Spotify for Creators](https://podcasters.spotify.com/pod/show/ogenkidesuka-fm)
 
 ## Social Service
 
-- [X (formerly Twitter)](https://twitter.com/okuto_oyama)
-- [Hollo](https://hollo.yamanoku.net/@yamanoku)
+- [X (formerly Twitter)](https://x.com/yamanoku)
 - [Bluesky](https://bsky.app/profile/yamanoku.net)
 - [GitHub](https://github.com/yamanoku)
-- [Facebook](https://facebook.com/okutooyama)
+
+## Contact Form
+
+> Use this form for work requests, consultations, and similar inquiries.
+
+- [日本語](https://yamanoku.net/#contact)
+- [English](https://yamanoku.net/en/#contact)
