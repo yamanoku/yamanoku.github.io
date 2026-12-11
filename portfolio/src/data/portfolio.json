@@ -15,9 +15,9 @@
     "github": "https://github.com/yamanoku/yamanoku.github.io",
     "site": "https://yamanoku.net",
     "thumbnail": {
-      "url": "https://yamanoku.net/ogp/ogp@2x.png",
-      "width": 1200,
-      "height": 630
+      "url": "https://yamanoku.net/og-image-portal.png",
+      "width": 2400,
+      "height": 1260
     }
   },
   {
