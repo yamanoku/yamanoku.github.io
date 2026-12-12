@@ -37,7 +37,7 @@ catalogs:
     markuplint: 5.9.0
     modern-normalize: 3.0.1
     oxfmt: 0.82.0
-    oxlint: 1.96.0
+    oxlint: 1.97.0
     vite: 8.4.2
     wrangler: 4.171.0
   yama-normalize:
