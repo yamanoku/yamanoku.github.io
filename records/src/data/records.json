@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-18",
+    "event": "Minato.dev#02",
+    "eventUrl": "https://minato-dev.connpass.com/event/413954/",
+    "resources": [
+      {
+        "title": "5分でContent Mappersを完全に理解する",
+        "url": "https://speakerdeck.com/yamanoku/understanding-content-mappers-in-5-min"
+      }
+    ],
+    "description": "TypeScriptが公式サポートしない.vueや.svelte、.astroなどの拡張子では、独自コンパイラやLanguage Server Pluginによる追従が必要で、Go製TypeScriptの恩恵を受けにくい課題を紹介。Content Mappersは独自形式のファイルを仮想TypeScriptへ対応付けるAPIであり、公式ツールへの追従、変更の即時反映、拡張子対応の容易化、変換と型チェックの分離を実現する仕組みとして説明した。"
+  },
+  {
     "date": "2026-12-05",
     "event": "フロントエンドカンファレンス東京2026",
     "eventUrl": "https://tokyo.fec.or.jp/2026/",
