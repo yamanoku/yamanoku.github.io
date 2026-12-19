@@ -208,8 +208,8 @@ catalogs:
       specifier: 53.5.1
       version: 53.5.1
     budoux:
-      specifier: 0.10.5
-      version: 0.10.5
+      specifier: 0.11.0
+      version: 0.11.0
     highlight.js:
       specifier: 11.12.0
       version: 11.12.0
@@ -407,7 +407,7 @@ importers:
         version: 53.5.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.161.0)(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(mermaid@12.3.0)(monaco-editor@0.58.0)(rolldown@1.4.0)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       budoux:
         specifier: catalog:presentations
-        version: 0.10.5
+        version: 0.11.0
       highlight.js:
         specifier: catalog:presentations
         version: 11.12.0
@@ -3300,8 +3300,8 @@ packages:
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
-  budoux@0.10.5:
-    resolution: {integrity: sha512-OpW3vYMtCd+V90ItkUNhvkF0y/R8wTm2xyg350RK65u5kdkwXht1ZWvX/9iCzhZ1ahIHGtiS+uY50JaTg3W98g==}
+  budoux@0.11.0:
+    resolution: {integrity: sha512-pLQPJgsA+q18LrR04oJVNoWgPAlPiNJnHXniruknsACfs9HtR1PekkfLen59XZfdOtqtWerlAsE2XH5EJ4CTbw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -9750,7 +9750,7 @@ snapshots:
       node-releases: 2.0.66
       update-browserslist-db: 1.4.0(browserslist@4.29.6)
 
-  budoux@0.10.5:
+  budoux@0.11.0:
     dependencies:
       commander: 15.0.0
       linkedom: 0.18.12
