@@ -211,8 +211,8 @@ catalogs:
       specifier: 0.11.0
       version: 0.11.0
     highlight.js:
-      specifier: 11.12.0
-      version: 11.12.0
+      specifier: 11.13.0
+      version: 11.13.0
     markdown-it:
       specifier: 15.0.3
       version: 15.0.3
@@ -410,7 +410,7 @@ importers:
         version: 0.11.0
       highlight.js:
         specifier: catalog:presentations
-        version: 11.12.0
+        version: 11.13.0
       markdown-it:
         specifier: catalog:presentations
         version: 15.0.3
@@ -4263,9 +4263,9 @@ packages:
   hey-listen@1.0.8:
     resolution: {integrity: sha512-COpmrF2NOg4TBWUJ5UVyaCU2A88wEMkUPK4hNqyCkqHbxT92BbvfjoSozkAIIm6XhicGlJHhFdullInrdhwU8Q==}
 
-  highlight.js@11.12.0:
-    resolution: {integrity: sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==}
-    engines: {node: '>=12.0.0'}
+  highlight.js@11.13.0:
+    resolution: {integrity: sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw==}
+    engines: {node: '>=20.0.0'}
 
   homedir-polyfill@1.0.3:
     resolution: {integrity: sha512-eSmmWE5bZTK2Nou4g0AI3zZ9rswp7GRKoKXS1BLUkvPviOqs4YTN1djQIqrXy9k5gEtdLPy86JjRwsNM9tnDcA==}
@@ -10729,7 +10729,7 @@ snapshots:
 
   hey-listen@1.0.8: {}
 
-  highlight.js@11.12.0: {}
+  highlight.js@11.13.0: {}
 
   homedir-polyfill@1.0.3:
     dependencies:
