@@ -47,7 +47,7 @@ catalogs:
     "@iconify-json/twemoji": 1.2.5
     "@iconify-json/vscode-icons": 1.2.105
     "@slidev/cli": 53.2.1
-    "@slidev/client": 53.2.1
+    "@slidev/client": 53.5.1
     "@slidev/theme-apple-basic": 0.25.1
     "@slidev/theme-default": 0.25.0
     "@slidev/types": 53.2.1
