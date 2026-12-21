@@ -24,6 +24,10 @@ body.portfolio-site {
   @supports (text-spacing-trim: trim-start) {
     text-spacing-trim: trim-start;
     font-feature-settings: normal;
+
+    :is(main, article) {
+      text-spacing-trim: trim-start;
+    }
   }
 
   :where(h1, h2, h3, p, ul) {
