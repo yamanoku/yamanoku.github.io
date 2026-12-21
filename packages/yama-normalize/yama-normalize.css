@@ -84,44 +84,6 @@
   }
 }
 
-/*
-  html font-weight is 400, inside 400–500. Claim that range with the lighter
-  local face so the OS Japanese font does not snap to the next heavier cut.
-  500 stays free for :lang(ja) em. Latin stays on Arial / Helvetica.
-*/
-@font-face {
-  font-family: "y-os-gothic";
-  font-style: normal;
-  font-weight: 100 499;
-  src:
-    local("Hiragino Sans W3"),
-    local("Hiragino Kaku Gothic ProN W3"),
-    local("Yu Gothic Regular"),
-    local("YuGothic-Regular"),
-    local("Meiryo");
-}
-@font-face {
-  font-family: "y-os-gothic";
-  font-style: normal;
-  font-weight: 500 699;
-  src:
-    local("Hiragino Sans W5"),
-    local("Yu Gothic Medium"),
-    local("YuGothic-Medium"),
-    local("Hiragino Kaku Gothic ProN W6"),
-    local("Meiryo Bold");
-}
-@font-face {
-  font-family: "y-os-gothic";
-  font-style: normal;
-  font-weight: 700 900;
-  src:
-    local("Hiragino Sans W6"),
-    local("Yu Gothic Bold"),
-    local("YuGothic-Bold"),
-    local("Hiragino Kaku Gothic ProN W6"),
-    local("Meiryo Bold");
-}
 html {
   background-color: var(--y-body-background);
   color: var(--y-body-text-color);
@@ -131,7 +93,7 @@ html {
   overflow-wrap: break-word;
   text-underline-offset: 0.3em;
   -webkit-font-smoothing: antialiased;
-  font-family: Arial, Helvetica, "y-os-gothic", sans-serif, "Apple Color Emoji",
+  font-family: Arial, Helvetica, sans-serif, "Apple Color Emoji",
     "Segoe UI Emoji", "Segoe UI Symbol";
   font-weight: 400;
 }
