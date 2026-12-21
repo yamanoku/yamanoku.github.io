@@ -14,6 +14,7 @@ export const copy = {
     categories: translations.ja["portfolio.categories"],
     category: {
       website: translations.ja["portfolio.categories.website"],
+      app: translations.ja["portfolio.categories.app"],
       event: translations.ja["portfolio.categories.event"],
       "source-code": translations.ja["portfolio.categories.sourceCode"],
       "advent-calendar": translations.ja["portfolio.categories.adventCalendar"],
@@ -41,6 +42,7 @@ export const copy = {
     categories: translations.en["portfolio.categories"],
     category: {
       website: translations.en["portfolio.categories.website"],
+      app: translations.en["portfolio.categories.app"],
       event: translations.en["portfolio.categories.event"],
       "source-code": translations.en["portfolio.categories.sourceCode"],
       "advent-calendar": translations.en["portfolio.categories.adventCalendar"],

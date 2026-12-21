@@ -62,7 +62,7 @@ describe("repository data validation", () => {
     invalid[0].categories = ["website", "demo"];
     assert.throws(
       () => validatePortfolio(invalid),
-      /categories\[1\] は website, event, source-code, advent-calendar, book, curation のいずれかにしてください/
+      /categories\[1\] は website, app, event, source-code, advent-calendar, book, curation のいずれかにしてください/
     );
   });
 
