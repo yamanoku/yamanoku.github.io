@@ -63,7 +63,7 @@
     ],
     "articles": [],
     "github": "https://github.com/yamanoku/birthday-countdown",
-    "site": "https://birthday.yamanoku.net/",
+    "site": "https://birthday.yamanoku.app/",
     "thumbnail": {
       "url": "/thumbnails/birthday-countdown.png",
       "width": 1000,
@@ -116,7 +116,7 @@
       }
     ],
     "github": "https://github.com/yamanoku/oclock",
-    "site": "https://oclock.yamanoku.net/",
+    "site": "https://oclock.yamanoku.app/",
     "thumbnail": {
       "url": "/thumbnails/oclock-app.png",
       "width": 2880,
