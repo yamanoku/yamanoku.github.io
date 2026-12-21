@@ -127,7 +127,7 @@ pnpm site -- links list social
 
 ### ポートフォリオ
 
-識別子は `--id` で、完全一致です。保存は作った日の古い順です。`add` と、作成日を変える `update` は、その順へ並べ直します。同じ日の項目は、既存の並びを保ったまま新しいものを後ろに置きます。`--github` と `--site` はどちらも省略できます。`update` で空文字を渡すとその項目を消します。カテゴリは `--category` で、`website`、`event`、`source-code`、`advent-calendar`、`book`、`curation` から1つ以上を繰り返します。複数当たる場合は重ねます。保存時はこの並び順に揃えます。`update` で指定すると、その一覧を置き換えます。関連記事は `--article-title` と `--article-url` を同じ件数・同じ順で繰り返します。`update` で指定すると、その一覧を置き換えます。空にするときは `--clear-articles` です。
+識別子は `--id` で、完全一致です。保存は作った日の古い順です。`add` と、作成日を変える `update` は、その順へ並べ直します。同じ日の項目は、既存の並びを保ったまま新しいものを後ろに置きます。`--github` と `--site` はどちらも省略できます。`update` で空文字を渡すとその項目を消します。カテゴリは `--category` で、`website`、`app`、`event`、`source-code`、`advent-calendar`、`book`、`curation` から1つ以上を繰り返します。複数当たる場合は重ねます。保存時はこの並び順に揃えます。`update` で指定すると、その一覧を置き換えます。関連記事は `--article-title` と `--article-url` を同じ件数・同じ順で繰り返します。`update` で指定すると、その一覧を置き換えます。空にするときは `--clear-articles` です。
 
 ```bash
 pnpm site -- portfolio list

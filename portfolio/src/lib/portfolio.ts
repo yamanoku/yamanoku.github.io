@@ -5,6 +5,7 @@ export type WorkArticle = {
 
 export const WORK_CATEGORIES = [
   "website",
+  "app",
   "event",
   "source-code",
   "advent-calendar",

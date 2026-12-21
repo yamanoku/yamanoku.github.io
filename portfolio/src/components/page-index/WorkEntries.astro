@@ -171,6 +171,16 @@ const groups = entries.reduce<Array<{ year: string; items: Entry[] }>>(
       }
     }
 
+    &:has(#category-app:checked) {
+      .catalog-year:has(.work[data-categories~="app"]) {
+        display: block;
+      }
+
+      .work[data-categories~="app"] {
+        display: flex;
+      }
+    }
+
     &:has(#category-event:checked) {
       .catalog-year:has(.work[data-categories~="event"]) {
         display: block;

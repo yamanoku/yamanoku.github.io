@@ -883,7 +883,7 @@ const workDetailArgs = {
     type: "string" as const,
     multiple: true as const,
     description:
-      "カテゴリ。website, event, source-code, advent-calendar, book, curation。複数あるときは繰り返す。指定すると一覧を置き換える"
+      "カテゴリ。website, app, event, source-code, advent-calendar, book, curation。複数あるときは繰り返す。指定すると一覧を置き換える"
   },
   articleTitle: {
     type: "string" as const,

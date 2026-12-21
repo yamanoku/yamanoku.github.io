@@ -29,7 +29,7 @@
     },
     "createdAt": "2016-12-08",
     "categories": [
-      "website",
+      "app",
       "source-code"
     ],
     "articles": [
@@ -59,6 +59,7 @@
     },
     "createdAt": "2017-10-13",
     "categories": [
+      "app",
       "source-code"
     ],
     "articles": [],
@@ -107,6 +108,7 @@
     },
     "createdAt": "2021-04-11",
     "categories": [
+      "app",
       "source-code"
     ],
     "articles": [
