@@ -141,6 +141,12 @@ const endpoint =
       padding-block: var(--y-rhythm-1);
     }
 
+    @supports (text-box: trim-both cap alphabetic) {
+      button[type="submit"] {
+        padding-block: calc(var(--y-rhythm-1) + (1lh - 1cap) / 2);
+      }
+    }
+
     .field-error {
       display: none;
       margin: 0;

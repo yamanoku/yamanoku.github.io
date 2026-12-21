@@ -91,6 +91,7 @@ html {
   font-size: var(--y-font-size-base);
   line-height: var(--y-rhythm-3);
   overflow-wrap: break-word;
+  text-underline-offset: 0.3em;
   -webkit-font-smoothing: antialiased;
   font-family: Arial, Helvetica, sans-serif, "Apple Color Emoji",
     "Segoe UI Emoji", "Segoe UI Symbol";
@@ -114,15 +115,34 @@ body {
   margin: 0;
 }
 @supports (text-autospace: normal) {
-  body {
+  :is(body, article, main) {
     text-autospace: normal;
+  }
+}
+pre,
+code {
+  text-autospace: no-autospace;
+}
+@supports (text-spacing-trim: normal) {
+  :is(article, main) {
+    text-spacing-trim: normal;
+  }
+}
+@supports (text-spacing-trim: space-all) {
+  pre,
+  code {
+    text-spacing-trim: space-all;
   }
 }
 html:not([lang="ja"]) body {
   hyphens: auto;
 }
-html[lang="ja"] body {
-  line-break: loose;
+:lang(ja) {
+  line-break: strict;
+}
+:lang(ja) em {
+  font-style: normal;
+  font-weight: 500;
 }
 a {
   color: var(--y-link-color);
@@ -176,6 +196,21 @@ h6 {
   font-size: var(--y-h6-size);
   line-height: var(--y-rhythm-1);
 }
+/* BudouX inserts the <wbr>s. keep-all must not apply to a title without them. */
+h1:has(wbr) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  font-feature-settings: "palt";
+}
+:is(article, main) :is(h2, h3, h4, h5, h6) {
+  font-feature-settings: "palt";
+}
+@supports (word-break: auto-phrase) {
+  :is(article, main) :is(h2, h3, h4, h5, h6) {
+    word-break: auto-phrase;
+  }
+}
 section {
   display: block;
   margin-block: var(--y-block-margin);
@@ -190,6 +225,27 @@ p {
   margin-block: var(--y-typography-margin);
   font-size: var(--y-paragraph-size);
   line-height: var(--y-rhythm-3);
+}
+@supports (text-wrap: pretty) {
+  p {
+    text-wrap: pretty;
+  }
+}
+/* At publication, only Safari matches hanging-punctuation: first. pretty shortens every Japanese line there. */
+@supports (hanging-punctuation: first) {
+  :lang(ja) p {
+    text-wrap: wrap;
+  }
+}
+@supports (hanging-punctuation: allow-end) {
+  :is(article, main) :is(p, li):lang(ja) {
+    hanging-punctuation: allow-end;
+    padding-inline-end: 1em;
+  }
+}
+/* CSS cannot see a leading ※. class="note" marks the note; each-line keeps <br>-separated notes aligned. */
+.note {
+  text-indent: 1em hanging each-line;
 }
 img {
   max-inline-size: 100%;
@@ -284,4 +340,10 @@ th, td {
   padding-inline: var(--y-table-cell-padding);
   font-size: var(--y-table-cell-size);
   line-height: var(--y-rhythm-3);
+}
+@supports (text-box: trim-both cap alphabetic) {
+  :where(button, [type="button"], [type="submit"], [type="reset"]) {
+    text-box: trim-both cap alphabetic;
+    padding-block: calc((1lh - 1cap) / 2);
+  }
 }
