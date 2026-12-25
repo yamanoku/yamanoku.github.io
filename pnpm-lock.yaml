@@ -217,8 +217,8 @@ catalogs:
       specifier: 15.2.1
       version: 15.2.1
     markdown-it-footnote:
-      specifier: 4.0.0
-      version: 4.0.0
+      specifier: 4.1.0
+      version: 4.1.0
     vue:
       specifier: 3.5.48
       version: 3.5.48
@@ -416,7 +416,7 @@ importers:
         version: 15.2.1
       markdown-it-footnote:
         specifier: catalog:presentations
-        version: 4.0.0
+        version: 4.1.0
       vue:
         specifier: catalog:presentations
         version: 3.5.48(typescript@6.0.3)
@@ -4629,8 +4629,8 @@ packages:
   markdown-exit@2.1.3:
     resolution: {integrity: sha512-kHd0ffgNzRsjyd8ovxZX1iQsv1tkpRU9F7EGDcrMDxB6IwF5w0IMphqhIfDCSlgTh+NYSFyANaGQHsgHZU7mDw==}
 
-  markdown-it-footnote@4.0.0:
-    resolution: {integrity: sha512-WYJ7urf+khJYl3DqofQpYfEYkZKbmXmwxQV8c8mO/hGIhgZ1wOe7R4HLFNwqx7TjILbnC98fuyeSsin19JdFcQ==}
+  markdown-it-footnote@4.1.0:
+    resolution: {integrity: sha512-k8Te+gc5NZgjTJvJQ9P26gGNaGD3YBmFdfJPdvvgLW5S4yoBAOH2FkLUzXkZQRLYi+5A+NnR2fCrv0w4Ozl4kQ==}
 
   markdown-it-github-alerts@1.0.1:
     resolution: {integrity: sha512-NNATF4QdoGI07hyCitoB2YqJ1YcNVCKT89ut2VtfFY9rkeFCXe/V2lOonKQLpJiq5DjiZZepf97BJx5xOjFIAw==}
@@ -7962,7 +7962,7 @@ snapshots:
       magic-string: 1.4.5
       magic-string-stack: 2.0.0
       markdown-exit: 2.1.3
-      markdown-it-footnote: 4.0.0
+      markdown-it-footnote: 4.1.0
       markdown-it-github-alerts: 1.0.1(markdown-it@15.2.1)
       mlly: 1.8.2
       monaco-editor: 0.58.0
@@ -10976,7 +10976,7 @@ snapshots:
       punycode.js: 2.3.1
       uc.micro: 3.0.0
 
-  markdown-it-footnote@4.0.0: {}
+  markdown-it-footnote@4.1.0: {}
 
   markdown-it-github-alerts@1.0.1(markdown-it@15.2.1):
     dependencies:
