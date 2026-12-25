@@ -214,8 +214,8 @@ catalogs:
       specifier: 11.13.0
       version: 11.13.0
     markdown-it:
-      specifier: 15.0.3
-      version: 15.0.3
+      specifier: 15.2.1
+      version: 15.2.1
     markdown-it-footnote:
       specifier: 4.0.0
       version: 4.0.0
@@ -392,10 +392,10 @@ importers:
         version: 1.2.110
       '@slidev/cli':
         specifier: catalog:presentations
-        version: 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@types/markdown-it@14.1.2)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.0.3)(oxc-parser@0.153.0)(postcss@8.5.35)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(tsx@4.23.16)
+        version: 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@types/markdown-it@14.1.2)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.2.1)(oxc-parser@0.153.0)(postcss@8.5.35)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(tsx@4.23.16)
       '@slidev/client':
         specifier: catalog:presentations
-        version: 53.5.2(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(lightningcss@1.33.0)(markdown-it@15.0.3)(mermaid@12.3.0)(monaco-editor@0.58.0)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+        version: 53.5.2(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(lightningcss@1.33.0)(markdown-it@15.2.1)(mermaid@12.3.0)(monaco-editor@0.58.0)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       '@slidev/theme-apple-basic':
         specifier: catalog:presentations
         version: 0.25.1
@@ -413,7 +413,7 @@ importers:
         version: 11.13.0
       markdown-it:
         specifier: catalog:presentations
-        version: 15.0.3
+        version: 15.2.1
       markdown-it-footnote:
         specifier: catalog:presentations
         version: 4.0.0
@@ -3116,6 +3116,9 @@ packages:
   argparse@3.0.3:
     resolution: {integrity: sha512-Sn98ftV3KfsO8xfLPHG6oT8y+b0yvbrLgZjgPDXsharNY15tTAjqIsIju4S32nl6/iEUNNE4v+yL2Zhm8ooP3w==}
 
+  argparse@3.0.5:
+    resolution: {integrity: sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw==}
+
   aria-query@5.3.2:
     resolution: {integrity: sha512-COROpnaoap1E2F000S62r6A60uHZnmlvomhfyT2DlTcrY1OrBKn2UhH7qn5wTC9zMvD0AY7csdPSNwKP+7WiQw==}
     engines: {node: '>= 0.4'}
@@ -4561,6 +4564,9 @@ packages:
   linkify-it@6.1.0:
     resolution: {integrity: sha512-wJ/TwpSDTLepCrQoYWYIExIKg5Zchex2Nn5yk2mFnB+6PtdkHtyLx742md9csRjjOnGkKIS/RrbY7l8D6gT9Vw==}
 
+  linkify-it@6.1.2:
+    resolution: {integrity: sha512-cSnsAHdN6l53Dnq8OWZhivjOtShE/c39QDt891RYmA8KLN9Wt8szHE63V8Z7b2tTADnFnp5/i/Y07DHRzEUnTQ==}
+
   liquidjs@10.30.0:
     resolution: {integrity: sha512-Fw4wA+8CZsJkaeLEIlPE3AoponfjEZhj7FQvYNcAEcg7jNRik7mEMoaco382FBdrYlykVf6w4vClPNctz2OYjg==}
     engines: {node: '>=16'}
@@ -4635,8 +4641,8 @@ packages:
     resolution: {integrity: sha512-L//tDAkjTjJCU6pBUSBTgs3Kg4InVaZuUZog/b6V12UKhcDQ7S78877ibbCanRExwPuYP1CZD7Gd2dxSy1GXRg==}
     hasBin: true
 
-  markdown-it@15.0.3:
-    resolution: {integrity: sha512-+Az7Ojz3iRGu8KYMvJ6xVhvrxP3eE+vEtJX75Ow88XBpcQNV/0lGX5ZynIIBftREo4DC2jsveAMDaeltmm8QvQ==}
+  markdown-it@15.2.1:
+    resolution: {integrity: sha512-PCYTS+RkUhupN3irJZ6xM2abuE0cBdG+Ppyxf+UTOd6t5m4zCS+iBcy2tkOSPmSxcpYRR7VvdIKP1HIf23GbrQ==}
     hasBin: true
 
   markdown-table@3.0.4:
@@ -6910,11 +6916,11 @@ snapshots:
       dotenv: 16.3.1
       undici: 8.13.1
 
-  '@comark/markdown-it@0.4.0(@types/markdown-it@14.1.2)(markdown-it@15.0.3)':
+  '@comark/markdown-it@0.4.0(@types/markdown-it@14.1.2)(markdown-it@15.2.1)':
     dependencies:
       '@types/markdown-it': 14.1.2
       js-yaml: 4.3.0
-      markdown-it: 15.0.3
+      markdown-it: 15.2.1
 
   '@cspotcode/source-map-support@0.8.1':
     dependencies:
@@ -7838,7 +7844,7 @@ snapshots:
 
   '@shikijs/markdown-it@4.6.0':
     dependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.2.1
       shiki: 4.6.0
 
   '@shikijs/monaco@4.6.0':
@@ -7892,7 +7898,7 @@ snapshots:
       floating-vue: 5.4.0(@nuxt/kit@3.21.7(magicast@0.5.5))(vue@3.5.48(typescript@6.0.3))
       lz-string-es: 1.0.0
       magic-string: 1.4.5
-      markdown-it: 15.0.3
+      markdown-it: 15.2.1
       mdast-util-from-markdown: 2.1.0(supports-color@10.2.2)
       mdast-util-gfm: 3.1.0(supports-color@10.2.2)
       mdast-util-to-hast: 13.2.1
@@ -7919,11 +7925,11 @@ snapshots:
     dependencies:
       escape-string-regexp: 5.0.0
 
-  '@slidev/cli@53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@types/markdown-it@14.1.2)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.0.3)(oxc-parser@0.153.0)(postcss@8.5.35)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(tsx@4.23.16)':
+  '@slidev/cli@53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@types/markdown-it@14.1.2)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.2.1)(oxc-parser@0.153.0)(postcss@8.5.35)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(tsx@4.23.16)':
     dependencies:
       '@antfu/ni': 30.6.0
       '@antfu/utils': 9.3.0
-      '@comark/markdown-it': 0.4.0(@types/markdown-it@14.1.2)(markdown-it@15.0.3)
+      '@comark/markdown-it': 0.4.0(@types/markdown-it@14.1.2)(markdown-it@15.2.1)
       '@iconify-json/carbon': 1.2.30
       '@iconify-json/ph': 1.2.2
       '@iconify-json/svg-spinners': 1.2.4
@@ -7934,7 +7940,7 @@ snapshots:
       '@shikijs/markdown-it': 4.6.0
       '@shikijs/twoslash': 4.6.0(supports-color@10.2.2)(typescript@6.0.3)
       '@shikijs/vitepress-twoslash': 4.6.0(@nuxt/kit@3.21.7(magicast@0.5.5))(supports-color@10.2.2)(typescript@6.0.3)
-      '@slidev/client': 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.0.3)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
+      '@slidev/client': 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.2.1)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       '@slidev/parser': 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       '@slidev/types': 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))
       '@unocss/extractor-mdc': 66.13.0
@@ -7957,7 +7963,7 @@ snapshots:
       magic-string-stack: 2.0.0
       markdown-exit: 2.1.3
       markdown-it-footnote: 4.0.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@15.0.3)
+      markdown-it-github-alerts: 1.0.1(markdown-it@15.2.1)
       mlly: 1.8.2
       monaco-editor: 0.58.0
       obug: 3.0.0
@@ -8042,7 +8048,7 @@ snapshots:
       - unloader
       - webpack
 
-  '@slidev/client@53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.0.3)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))':
+  '@slidev/client@53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.2.1)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))':
     dependencies:
       '@antfu/utils': 9.3.0
       '@fix-webm-duration/fix': 1.0.1
@@ -8072,7 +8078,7 @@ snapshots:
       fuse.js: 7.5.0
       katex: 0.19.1
       lz-string: 1.5.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@15.0.3)
+      markdown-it-github-alerts: 1.0.1(markdown-it@15.2.1)
       mermaid: 12.3.0
       monaco-editor: 0.58.0
       nanotar: 0.3.0
@@ -8123,7 +8129,7 @@ snapshots:
       - vite
       - webpack
 
-  '@slidev/client@53.5.2(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(lightningcss@1.33.0)(markdown-it@15.0.3)(mermaid@12.3.0)(monaco-editor@0.58.0)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))':
+  '@slidev/client@53.5.2(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(katex@0.19.1)(lightningcss@1.33.0)(markdown-it@15.2.1)(mermaid@12.3.0)(monaco-editor@0.58.0)(oxc-parser@0.153.0)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.16)(yaml@2.9.1))':
     dependencies:
       '@antfu/utils': 9.3.0
       '@iconify-json/carbon': 1.2.30
@@ -8146,7 +8152,7 @@ snapshots:
       floating-vue: 5.4.0(@nuxt/kit@3.21.7(magicast@0.5.5))(vue@3.5.48(typescript@6.0.3))
       fuse.js: 7.5.0
       lz-string: 1.5.0
-      markdown-it-github-alerts: 1.0.1(markdown-it@15.0.3)
+      markdown-it-github-alerts: 1.0.1(markdown-it@15.2.1)
       nanotar: 0.3.0
       pptxgenjs: 4.0.1
       shiki: 4.6.1
@@ -9445,6 +9451,8 @@ snapshots:
   argparse@2.0.1: {}
 
   argparse@3.0.3: {}
+
+  argparse@3.0.5: {}
 
   aria-query@5.3.2: {}
 
@@ -10889,6 +10897,10 @@ snapshots:
     dependencies:
       uc.micro: 3.0.0
 
+  linkify-it@6.1.2:
+    dependencies:
+      uc.micro: 3.0.0
+
   liquidjs@10.30.0:
     dependencies:
       commander: 10.0.1
@@ -10966,9 +10978,9 @@ snapshots:
 
   markdown-it-footnote@4.0.0: {}
 
-  markdown-it-github-alerts@1.0.1(markdown-it@15.0.3):
+  markdown-it-github-alerts@1.0.1(markdown-it@15.2.1):
     dependencies:
-      markdown-it: 15.0.3
+      markdown-it: 15.2.1
 
   markdown-it@14.3.3:
     dependencies:
@@ -10979,11 +10991,11 @@ snapshots:
       punycode.js: 2.3.1
       uc.micro: 2.1.0
 
-  markdown-it@15.0.3:
+  markdown-it@15.2.1:
     dependencies:
-      argparse: 3.0.3
+      argparse: 3.0.5
       entities: 8.1.0
-      linkify-it: 6.1.0
+      linkify-it: 6.1.2
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 3.0.0
