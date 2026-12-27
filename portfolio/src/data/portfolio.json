@@ -509,8 +509,8 @@
     "id": "conference-site-advent-calendar-2026",
     "name": "やまのくの技術カンファレンスサイト探訪 Advent Calendar 2026",
     "description": {
-      "ja": "2026年に開催された国内の技術カンファレンス25のWebサイトを、1日1サイトずつ訪問・紹介したひとりアドベントカレンダーの振り返り記録です。総括では、TOPページ1枚に収める構成と多ページ構成の使い分け、AstroやNext.js、Tailwind CSSといった採用技術、CloudflareやGitHub Pagesなどの配信基盤の傾向を整理。加えて、開催地の世界観を表現したビジュアル、マイタイムテーブルなどの実用機能、日英の多言語対応やアクセシビリティ配慮、思わず笑うような遊び心まで、各サイトの個性と運営の想いが表れた発見をまとめています。",
-      "en": "The wrap-up record of a solo Advent calendar that visited and introduced the official websites of 25 domestic technical conferences held in 2026, one site per day. The retrospective organizes trends across three viewpoints: the choice between single-page and multi-page structures, adopted technologies such as Astro, Next.js, and Tailwind CSS, and hosting platforms including Cloudflare and GitHub Pages. It also collects site-specific highlights, from visuals expressing each host region's identity and practical features like personal timetables, to bilingual support, accessibility considerations, and playful easter eggs, showing how each conference's culture and intent shape its website."
+      "ja": "2026年に開催された国内技術カンファレンスの25サイトを、1日1サイトずつ訪問・紹介するひとりアドベントカレンダーです。X Articleで管理して告知と共に記事を閲覧できるようにした。統括記事では、各サイトの特徴や技術選定、運営の工夫について紹介をして、来年以降のカンファレンスサイト作成のヒントとなるようなデータを共有するようにした。",
+      "en": "A solo Advent calendar that visits and introduces 25 sites of domestic technical conferences held in 2026, one site per day. The entries are managed on X Article so that they can be read alongside the announcements. The wrap-up article presents each site's characteristics, technology choices, and operational ideas, sharing data that can serve as hints for building conference websites in the years to come."
     },
     "createdAt": "2026-12-01",
     "categories": [
