@@ -3,6 +3,12 @@
   "homeUrl": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm",
   "episodes": [
     {
+      "id": "e2ded91c-67bb-436e-8146-228088549464",
+      "title": "vol.49 エモーショナルにモノづくりしよう",
+      "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-49-e3v3mqk",
+      "datetime": "2026-12-27T03:00:01.000Z"
+    },
+    {
       "id": "65ec3ef0-3d2f-4c33-bbba-bad6d61f14c4",
       "title": "vol.48 デザインハーネスから考える「良きデザイン」とは何か",
       "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-48-e3sj7il",
@@ -25,12 +31,6 @@
       "title": "vol.45【ゲスト：naokihaba】Vite+ チームメンバーとお元気ですか",
       "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-45naokihabaVite-e3lqj36",
       "datetime": "2026-07-10T03:30:00.000Z"
-    },
-    {
-      "id": "cdf9711f-e7c7-4e4d-a322-3fcb522ed00e",
-      "title": "vol.44 これからのカンファレンスについて考える",
-      "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-44-e3l94li",
-      "datetime": "2026-06-26T05:00:00.000Z"
     }
   ]
 }
