@@ -30,6 +30,8 @@ export const copy = {
     recordsDescription: "これまでの登壇と発表資料をまとめたサイト",
     archives: "アーカイブ",
     archivesDescription: "これまで書いてきた記事やログをまとめたサイト",
+    weblog: "ウェブログ",
+    weblogDescription: "日記やブログ記事、ブックマークをまとめたログサイト",
     portalUrl: "https://yamanoku.net",
     contact: translations.ja["heading.contact"]
   },
@@ -60,6 +62,9 @@ export const copy = {
       "A page gathering talks and presentation materials to date.",
     archives: "Archives",
     archivesDescription: "A page gathering articles and logs written to date.",
+    weblog: "Weblog",
+    weblogDescription:
+      "A log site gathering diaries, blog posts, and bookmarks.",
     portalUrl: "https://yamanoku.net/en/",
     contact: translations.en["heading.contact"]
   }

@@ -61,6 +61,9 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
           <li>
             <a href="https://archives.yamanoku.net">{text.archives}</a>{lang === "ja" ? "：" : ": "}{text.archivesDescription}
           </li>
+          <li>
+            <a href="https://weblog.yamanoku.net">{text.weblog}</a>{lang === "ja" ? "：" : ": "}{text.weblogDescription}
+          </li>
         </ul>
       </section>
     </main>
