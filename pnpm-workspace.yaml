@@ -27,7 +27,7 @@ packages:
 catalogs:
   site-cli:
     "@types/node": 26.6.12
-    gunshi: 1.0.0-rc.13
+    gunshi: 1.0.0-rc.14
     tsx: 4.23.16
     typescript: 7.0.2
   website:
