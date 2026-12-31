@@ -28,7 +28,7 @@ catalogs:
   site-cli:
     "@types/node": 26.6.12
     gunshi: 1.0.0-rc.14
-    tsx: 4.23.16
+    tsx: 4.23.18
     typescript: 7.0.2
   website:
     astro: 7.5.3
