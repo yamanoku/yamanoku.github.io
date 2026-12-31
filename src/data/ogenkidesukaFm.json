@@ -3,6 +3,12 @@
   "homeUrl": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm",
   "episodes": [
     {
+      "id": "c005f9d2-c307-49fb-8a62-e64a7dfe516e",
+      "title": "vol.50 2026年を振り返りました.fm",
+      "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-50-2026-fm-e3v3o77",
+      "datetime": "2026-12-31T03:00:00.000Z"
+    },
+    {
       "id": "e2ded91c-67bb-436e-8146-228088549464",
       "title": "vol.49 エモーショナルにモノづくりしよう",
       "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-49-e3v3mqk",
@@ -25,12 +31,6 @@
       "title": "vol.46 Yoitoi Summit、大吉祥寺.pm、HTML Night & HTML Dayの振り返り",
       "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-46-Yoitoi-Summit-pmHTML-Night--HTML-Day-e3o36ga",
       "datetime": "2026-08-31T06:00:00.000Z"
-    },
-    {
-      "id": "8b674eed-73f3-4391-ad27-864c9f24cc9e",
-      "title": "vol.45【ゲスト：naokihaba】Vite+ チームメンバーとお元気ですか",
-      "url": "https://podcasters.spotify.com/pod/show/ogenkidesuka-fm/episodes/vol-45naokihabaVite-e3lqj36",
-      "datetime": "2026-07-10T03:30:00.000Z"
     }
   ]
 }
