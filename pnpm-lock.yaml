@@ -243,8 +243,8 @@ catalogs:
       specifier: 1.4.0
       version: 1.4.0
     gen-interface-jp:
-      specifier: 0.8.1
-      version: 0.8.1
+      specifier: 0.9.0
+      version: 0.9.0
     markuplint:
       specifier: 5.11.0
       version: 5.11.0
@@ -344,7 +344,7 @@ importers:
         version: 7.5.5(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)
       gen-interface-jp:
         specifier: catalog:website
-        version: 0.8.1
+        version: 0.9.0
       modern-normalize:
         specifier: catalog:website
         version: 3.0.1
@@ -4068,8 +4068,8 @@ packages:
   fzf@0.5.2:
     resolution: {integrity: sha512-Tt4kuxLXFKHy8KT40zwsUPUkg1CrsgY25FxA2U/j/0WgEDCk3ddc/zLTCCcbSHX9FcKtLuVaDGtGE/STWC+j3Q==}
 
-  gen-interface-jp@0.8.1:
-    resolution: {integrity: sha512-G9Xo3b5tjEXnhdhsH/Yjp4YmqKLwM2Znt+NDuDGedGK3UuQ4cFDJaLOxpN275n5TgPBcvdzUuVy0zpC64/UCTg==}
+  gen-interface-jp@0.9.0:
+    resolution: {integrity: sha512-mpuRoyfuOyuRw9Hivc+XjeMjut5c8XxU/62VmDDiiM1cA50XYETUC692ZbdyLb4m+Dmpb8fnO5OXyHVBc4rkkA==}
 
   gensync@1.0.0-beta.2:
     resolution: {integrity: sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTqlg+VEbj7zzqEMBVNhzcGYYeqFo/TlYz6eQiFcp1HcsCZO+nGgS8zg==}
@@ -10306,7 +10306,7 @@ snapshots:
 
   fzf@0.5.2: {}
 
-  gen-interface-jp@0.8.1: {}
+  gen-interface-jp@0.9.0: {}
 
   gensync@1.0.0-beta.2: {}
 
