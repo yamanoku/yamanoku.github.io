@@ -190,8 +190,8 @@ catalogs:
       specifier: 1.2.5
       version: 1.2.5
     '@iconify-json/vscode-icons':
-      specifier: 1.2.111
-      version: 1.2.111
+      specifier: 1.2.112
+      version: 1.2.112
     '@slidev/cli':
       specifier: 53.2.1
       version: 53.2.1
@@ -389,7 +389,7 @@ importers:
         version: 1.2.5
       '@iconify-json/vscode-icons':
         specifier: catalog:presentations
-        version: 1.2.111
+        version: 1.2.112
       '@slidev/cli':
         specifier: catalog:presentations
         version: 53.2.1(@nuxt/kit@3.21.7(magicast@0.5.5))(@oxc-project/types@0.163.0)(@types/markdown-it@14.1.2)(@types/node@26.6.12)(@vitejs/devtools-kit@0.7.6(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)(yaml@2.9.1)))(@vue/compiler-sfc@3.5.46)(cac@7.1.0)(crossws@0.4.17(srvx@1.0.8))(esbuild@0.28.2)(lightningcss@1.33.0)(magicast@0.5.5)(markdown-it@15.3.0)(oxc-parser@0.153.0)(postcss@8.5.35)(rolldown@1.5.1)(srvx@1.0.8)(supports-color@10.2.2)(tsx@4.23.18)
@@ -1190,8 +1190,8 @@ packages:
   '@iconify-json/twemoji@1.2.5':
     resolution: {integrity: sha512-uKpuIEV0v6K5BW3Mjdyl+XKFVAbbcPxAgifKvEMtZoUZB5+YiY5zaMm2uNNCxyXzAWU9yNLlj41WU6/mvgALsw==}
 
-  '@iconify-json/vscode-icons@1.2.111':
-    resolution: {integrity: sha512-deAizf04tiZumbeGo+9agKGR8QmbS+RpjthETZnH2hJhDRctrs9EiixuaR/+tGbELkMCTpt1m32IodcjEx8TQQ==}
+  '@iconify-json/vscode-icons@1.2.112':
+    resolution: {integrity: sha512-7TKY6ye7fvILpJTZDtl8kRYsFSr7LlIBOsBPaYCUhqcPYrgedZ96tGgx1gcvC6SVKa7m/nfFZ6VQ7VZBBf4jbA==}
 
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
@@ -6948,7 +6948,7 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify-json/vscode-icons@1.2.111':
+  '@iconify-json/vscode-icons@1.2.112':
     dependencies:
       '@iconify/types': 2.0.0
 
