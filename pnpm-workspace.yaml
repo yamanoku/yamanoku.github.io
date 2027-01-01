@@ -31,7 +31,7 @@ catalogs:
     tsx: 4.23.18
     typescript: 7.0.2
   website:
-    astro: 7.5.5
+    astro: 7.5.8
     cf: 1.4.0
     gen-interface-jp: 0.9.0
     markuplint: 5.11.0
