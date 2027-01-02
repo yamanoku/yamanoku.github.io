@@ -227,8 +227,8 @@ catalogs:
       specifier: 26.6.12
       version: 26.6.12
     gunshi:
-      specifier: 1.0.0-rc.14
-      version: 1.0.0-rc.14
+      specifier: 1.0.2
+      version: 1.0.2
     tsx:
       specifier: 4.23.18
       version: 4.23.18
@@ -319,7 +319,7 @@ importers:
     dependencies:
       gunshi:
         specifier: catalog:site-cli
-        version: 1.0.0-rc.14
+        version: 1.0.2
     devDependencies:
       '@types/node':
         specifier: catalog:site-cli
@@ -4140,8 +4140,8 @@ packages:
     resolution: {integrity: sha512-5v6yZd4JK3eMI3FqqCouswVqwugaA9r4dNZB1wwcmrD02QkV5H0y7XBQW8QwQqEaZY1pM9aqORSORhJRdNK44Q==}
     engines: {node: '>=6.0'}
 
-  gunshi@1.0.0-rc.14:
-    resolution: {integrity: sha512-SpUTIzqRzr41q6oxN1lcQgXL9O3+44kqY8FyFfRFcMtpP0KustRAqEl8LhmpDYGDd112wUy26E1AaO1GwvZN1g==}
+  gunshi@1.0.2:
+    resolution: {integrity: sha512-GI+PReSZNN5GU01Itp393+MJWMIoVcftg7MpRa3rrpUT6hbqnnGEvcYMORhOBSA1d2ydf6woV9HA+Sbkby9WZw==}
     engines: {node: '>= 22'}
 
   h3@1.15.11:
@@ -10388,7 +10388,7 @@ snapshots:
       section-matter: 1.0.0
       strip-bom-string: 1.0.0
 
-  gunshi@1.0.0-rc.14: {}
+  gunshi@1.0.2: {}
 
   h3@1.15.11:
     dependencies:
